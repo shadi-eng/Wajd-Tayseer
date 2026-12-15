@@ -9,6 +9,13 @@
             Console.WriteLine("X");
             int y=int.Parse(Console.ReadLine());
             Console.WriteLine();
+
+
+            if (x.ToString().Length != y.ToString().Length)
+                Console.WriteLine("Numbers are not the same length");
+            else
+                Console.WriteLine("The same");
+
             string strx = x + ""; //عدد+نص= نص
             string stry = y.ToString();
             if(strx.Length!=stry.Length)
